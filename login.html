@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Login</h1>
+        <p class="subtitle">Please enter your credentials to access your account</p>
+        
+        <form>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <div class="form-options">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="remember">
+                    <span>Remember me</span>
+                </label>
+                <a href="#" class="forgot-link">Forgot password?</a>
+            </div>
+            
+            <div class="submit-wrapper">
+                <button type="submit" class="submit-btn">Login</button>
+            </div>
+        </form>
+        
+        <div class="info">
+            <p>Don't have an account?</p>
+            <a href="#">Sign up here</a>
+        </div>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,191 @@
+body{
+    margin: 0;
+}
+header{
+   background-color: #1d546c;
+   padding: 12px 30px;
+}
+header,
+nav{ width: 98%;}
+
+#logo{
+    float: left;
+}
+#logo h1{
+    float: right;
+    color: #f4f4f4;
+    padding: 2px;
+}
+#search{
+    display: inline-block;
+    margin-left: 250px;
+    margin-top: 10px;
+}
+#searchbar{
+    width: 250px;
+    border-radius: 15px;
+    border-color: #1d546c;
+    padding: 10px 15px;
+    margin-top: 9px;
+    height: 30px;
+    border: #f4f4f4;
+    color: #1d546c;
+}
+#btn{
+width:60px;
+border-radius: 15px;
+color: #1d546c;
+}
+#btn:hover{
+    background-color: #1d546c;
+    font-family: cursive ;
+    color: #f4f4f4;
+}
+#logo{ 
+    margin-left: -19px;
+}
+#log{
+    float: right;
+    margin-right: 0 20px;
+    white-space: nowrap;;
+}
+#log img{
+    float: none;
+    display: inline-block;
+    width: 60px;
+    margin-right: 10px;
+    margin-top: 12px;
+    position: relative;
+    top: 6px;
+}
+#log a{
+    display: inline-block;
+    color: #f4f4f4;
+    text-decoration: none;
+    font-size: xx-large;
+    margin-left: 15px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    margin-top: 0;
+    background-color: #f4f4f4;
+    margin-left: 20px;
+    margin: 0;
+    justify-content: space-between;
+}
+
+nav ul{
+    list-style-type: none;
+    text-align: left;
+    padding: 0;
+    margin: 0;
+}
+nav ul li{
+    display: inline;
+    margin-left: 50px;
+}
+nav ul li a{
+    display: inline-block;
+    width: 170px;
+    text-decoration: none;
+    color: #1d546c;
+}
+nav ul li a:hover{
+    background-color: #1d546c;
+    color: #f4f4f4;
+    width: 70px;
+}
+
+nav a,
+nav img {
+  display: inline-flex;
+  align-items: center;
+}
+
+
+body{
+    font-family: Arial;
+    text-align: left;
+    background-color: #0c2b4e;
+    margin: 0;
+
+}
+h1{color: white;
+margin-left: 20px;}
+
+label{ color: white;
+font-weight: bold;
+display: inline-block;
+margin-right: 8px;}
+
+.filters{
+    margin-bottom: 25px;
+    padding-left: 25px;
+}
+.control {  padding-left: 25px;}
+
+select {
+  padding: 8px 14px;
+  border-radius: 999px;   
+  border: 1px solid #ccc;
+  outline: none;
+  padding: 6px 12px;
+}
+
+
+.products{
+    width: 90%;
+    margin: auto;
+    display: flex
+}
+.product-card{
+    width: 45%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 15px;
+    background-color: #f4f4f4;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.x{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.products{
+    background-color: #1d546c;
+    margin: auto;
+    padding: 15px; 
+}
+
+button{
+    padding: 8px 15px;
+    background-color: #0c2b4e;
+    color: white;
+    border: none;
+   cursor: pointer;
+   text-align: center;
+}
+
+button :hover{
+    background-color: #86919d;
+}
+
+#left{
+    float: left;
+    margin-left: 10px;
+}
+
+#right{
+    float: right;
+    margin-right: 10px;
+}
+
+.price{
+    color: #0c2b4e;
+    font-weight: bold;
+    font-size: 17px;
+}
+    

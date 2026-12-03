@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sign Up</h1>
+        <p class="subtitle">Create a new account to get started</p>
+        
+        <form>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+            </div>
+            
+            <div class="form-options">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="terms" required>
+                    <span>I agree to the terms and conditions</span>
+                </label>
+            </div>
+            
+            <div class="submit-wrapper">
+                <button type="submit" class="submit-btn">Sign Up</button>
+            </div>
+        </form>
+        
+        <div class="info">
+            <strong>Already have an account?</strong>
+            <a href="login.html">Login here</a>
+        </div>
+    </div>
+</body>
+</html>
+
